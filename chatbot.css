@@ -100,7 +100,7 @@ main.project-detail {
   background: var(--card-bg);
   border: 1px solid var(--border);
   padding: 2rem;
-  border-radius: 2rem;
+  
 }
 
 /* ── Headings ───────────────────────────────────── */
